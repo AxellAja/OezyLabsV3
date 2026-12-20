@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 08:59 UTC",
+ "updated": "2026-12-20 01:58 UTC",
  "providers": {
   "lol": {
    "pages": 81,
@@ -13,9 +13,9 @@
     "/api/badboy"
    ],
    "err_contoh": [
-    "https://api.lolhuman.xyz/feature/image-processing/zombie-effect -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/image-processing/bubble-chat -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/image-processing/wanted -> HTTPError 429"
+    "https://api.lolhuman.xyz/feature/image-processing/rip -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/image-processing/facepalm -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/image-processing/image-rounded -> HTTPError 429"
    ]
   },
   "gen": {
@@ -30,8 +30,8 @@
     "/api/ai/aibaby"
    ],
    "err_contoh": [
-    "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404",
     "https://api.gencipta.com/id/status -> HTTPError 404",
+    "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404",
     "https://api.gencipta.com/_next/static/chunks/${a} -> HTTPError 404"
    ]
   },
