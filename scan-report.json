@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 01:58 UTC",
+ "updated": "2026-12-20 08:58 UTC",
  "providers": {
   "lol": {
    "pages": 81,
@@ -13,14 +13,14 @@
     "/api/badboy"
    ],
    "err_contoh": [
-    "https://api.lolhuman.xyz/feature/image-processing/rip -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/image-processing/facepalm -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/image-processing/image-rounded -> HTTPError 429"
+    "https://api.lolhuman.xyz/feature/image-processing/bed -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/image-processing/rainbow -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/image-processing/filter-slumber -> HTTPError 429"
    ]
   },
   "gen": {
    "pages": 150,
-   "errors": 3,
+   "errors": 2,
    "endpoints": 755,
    "contoh": [
     "/api/ai/acloud",
@@ -31,8 +31,7 @@
    ],
    "err_contoh": [
     "https://api.gencipta.com/id/status -> HTTPError 404",
-    "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404",
-    "https://api.gencipta.com/_next/static/chunks/${a} -> HTTPError 404"
+    "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404"
    ]
   },
   "fgsi": {
@@ -48,7 +47,7 @@
   "nex": {
    "pages": 23,
    "errors": 1,
-   "endpoints": 361,
+   "endpoints": 360,
    "contoh": [
     "/ai/Natalie",
     "/ai/alisia",
