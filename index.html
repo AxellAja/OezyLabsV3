@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OezyLabs V3 · Playground REST API</title>
+<meta name="description" content="OezyLabs V3: satu tempat untuk mencoba ribuan endpoint REST API. Cari, isi parameter, jalankan, lihat hasilnya.">
+<meta name="theme-color" content="#070b1f">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css?v=30">
+<script src="anti-inspect-element.js?v=30"></script>
+</head><body>
+<div class="bg" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i></div>
+<a class="skip" href="#s">Lewati ke pencarian</a>
+
+<header class="glass hdr">
+ <a class="brand" href="./" aria-label="OezyLabs V3, beranda"><img src="logo.png" alt="" width="32" height="32"><span>Oezy<b>Labs</b> <em>V3</em></span><small id="ver"></small></a>
+ <button id="hb" class="ic" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">☰</button>
+ <nav id="nav" aria-label="Menu utama">
+  <button id="bs">⚙ Pengaturan</button>
+  <button id="ba">➕ Tambah Endpoint</button>
+  <button id="bd">☕ Donasi</button>
+  <button id="bc">📜 Changelog</button>
+ </nav>
+</header>
+
+<main id="app">
+ <section class="glass hero" id="hero" aria-labelledby="ttl">
+  <h1 id="ttl">Satu tempat untuk <span class="hl">ribuan</span> REST API</h1>
+  <p class="lead">Cari fitur, isi parameter, jalankan, dan lihat hasilnya langsung di browser. Tanpa server, tanpa ribet.</p>
+  <div class="sr"><input id="s" type="search" placeholder="Cari fitur (nama, kategori, provider)…" aria-label="Cari fitur" autocomplete="off"><button id="sc" class="ic" aria-label="Bersihkan pencarian">✕</button></div>
+  <div class="m" id="cnt" aria-live="polite"></div>
+ </section>
+ <div class="panes">
+  <section id="list" class="glass pane" aria-label="Daftar fitur"></section>
+  <section id="det" class="glass pane" aria-label="Detail fitur"><p class="em0">Pilih fitur di daftar untuk mulai.</p></section>
+ </div>
+</main>
+
+<footer class="glass ftr">
+ <span>© <span id="yr"></span> OezyLabs V3</span>
+ <span class="sp"></span>
+ <button id="st" class="lnk">Tentang</button>
+ <button id="sx" class="lnk" aria-label="Rahasia">?</button>
+ <span id="clk" aria-label="Jam"></span>
+</footer>
+
+<div id="scare" hidden><img src="scare.jpg" alt=""><div class="cap">wkwk kena 😂<br><small>ketuk untuk menutup</small></div></div>
+<script src="keys.js?v=30"></script><script src="catalog.js?v=30"></script><script src="catalog.docs.js?v=30"></script><script src="catalog.generated.js?v=30"></script><script src="changelog.js?v=30"></script><script src="app.js?v=30"></script>
+</body></html>
