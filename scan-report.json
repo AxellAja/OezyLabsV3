@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 09:32 UTC",
+ "updated": "2026-12-24 09:48 UTC",
  "providers": {
   "lol": {
    "pages": 81,
@@ -13,14 +13,14 @@
     "/api/badboy"
    ],
    "err_contoh": [
-    "https://api.lolhuman.xyz/feature/information/jadwal-tv-now -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/information/corona-global -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/information/translate -> HTTPError 429"
+    "https://api.lolhuman.xyz/feature/textprome/green-neon -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/textprome/sand-writing -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/textprome/pornhub -> HTTPError 429"
    ]
   },
   "gen": {
    "pages": 150,
-   "errors": 0,
+   "errors": 2,
    "endpoints": 755,
    "contoh": [
     "/api/ai/acloud",
@@ -29,7 +29,10 @@
     "/api/ai/ai4chat",
     "/api/ai/aibaby"
    ],
-   "err_contoh": []
+   "err_contoh": [
+    "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404",
+    "https://api.gencipta.com/id/status -> HTTPError 404"
+   ]
   },
   "fgsi": {
    "pages": 0,
@@ -42,7 +45,7 @@
    "dipakai": "data lama (0)"
   },
   "nex": {
-   "pages": 23,
+   "pages": 21,
    "errors": 1,
    "endpoints": 361,
    "contoh": [
@@ -67,11 +70,13 @@
    "dipakai": "data lama (0)"
   },
   "ana": {
-   "pages": 11,
-   "errors": 0,
+   "pages": 10,
+   "errors": 1,
    "endpoints": 0,
    "contoh": [],
-   "err_contoh": [],
+   "err_contoh": [
+    "https://anabot.my.id/_next/static/s2MjeZQGxhRbbcKsjFIGD/_ssgManifest.js -> HTTPError 400"
+   ],
    "sample": [
     "https://anabot.my.id/docs",
     " for a Bible verse or topic.\"},{\"name\":\"apikey\",\"type\":\"text\",\"required\":true,\"default\":\"freeApikey\",\"description\":\"\\nAPI key for authentication.\"}]},{\"id\":\"aio\",\"name\":\"All In One Downloader\",\"category\":\"Downloader\",\"method\":\"GET\",\"path\":\"/api/download/aio\",\"params\":[{\"name\":\"url\",\"type\":\"text\",\"required\":true,\"placeholder\":\"Example: URL Spotify, TikTok, IG, etc.\",\"default\":\"\",\"description\":\"\\nThe URL of the media content to download.\"},{\"name\":\"apikey\",\"type\":\"text\",\"required\":true,\"default\":\"freeApikey\",\"description\":\"\\nAPI key for authentication.\"}]},{\"id\":\"andisearch\",\"name\":\"Andi\",\"category\":\"AI\",\"method\":\"GET\",\"path\":\"/api/ai/andisearch\",\"params\":[{\"name\":\"prompt\",\"type\":\"text\",\"requi"
@@ -79,8 +84,8 @@
    "dipakai": "data lama (390)"
   },
   "cld": {
-   "pages": 46,
-   "errors": 2,
+   "pages": 47,
+   "errors": 16,
    "endpoints": 4,
    "contoh": [
     "/chat",
@@ -90,7 +95,8 @@
    ],
    "err_contoh": [
     "https://api-cloud.my.id/$2 -> HTTPError 404",
-    "https://api-cloud.my.id/a/${esc(src)} -> HTTPError 404"
+    "https://api-cloud.my.id/a/${esc(src)} -> HTTPError 404",
+    "https://api-cloud.my.id/anime/${c.poster} -> HTTPError 404"
    ],
    "sample": [
     "https://api-cloud.my.id/feedback",
