@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 09:52 UTC",
+ "updated": "2026-12-26 09:25 UTC",
  "providers": {
   "lol": {
    "pages": 81,
@@ -13,14 +13,14 @@
     "/api/badboy"
    ],
    "err_contoh": [
-    "https://api.lolhuman.xyz/feature/checker/check-resi -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/checker/domain-check -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/checker/check-api-key -> HTTPError 429"
+    "https://api.lolhuman.xyz/feature/searcher/wallpaper-search-2 -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/searcher/music-search -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/searcher/google-play-store -> HTTPError 429"
    ]
   },
   "gen": {
    "pages": 150,
-   "errors": 2,
+   "errors": 4,
    "endpoints": 755,
    "contoh": [
     "/api/ai/acloud",
@@ -31,7 +31,8 @@
    ],
    "err_contoh": [
     "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404",
-    "https://api.gencipta.com/id/status -> HTTPError 404"
+    "https://api.gencipta.com/_next/static/chunks/${a} -> HTTPError 404",
+    "https://api.gencipta.com/_next/static/chunks/${e} -> HTTPError 404"
    ]
   },
   "fgsi": {
@@ -45,14 +46,19 @@
    "dipakai": "data lama (0)"
   },
   "nex": {
-   "pages": 0,
+   "pages": 21,
    "errors": 1,
-   "endpoints": 0,
-   "contoh": [],
-   "err_contoh": [
-    "https://api.nexray.eu.cc/category -> URLError "
+   "endpoints": 361,
+   "contoh": [
+    "/ai/Natalie",
+    "/ai/alisia",
+    "/ai/andisearch",
+    "/ai/bypass",
+    "/ai/chatgpt"
    ],
-   "dipakai": "data lama (361)"
+   "err_contoh": [
+    "https://api.nexray.eu.cc/introduction -> HTTPError 404"
+   ]
   },
   "neo": {
    "pages": 31,
@@ -77,7 +83,7 @@
    "dipakai": "data lama (390)"
   },
   "cld": {
-   "pages": 47,
+   "pages": 48,
    "errors": 16,
    "endpoints": 4,
    "contoh": [
@@ -87,9 +93,9 @@
     "/plugin-ai"
    ],
    "err_contoh": [
-    "https://api-cloud.my.id/$2 -> HTTPError 404",
     "https://api-cloud.my.id/a/${esc(src)} -> HTTPError 404",
-    "https://api-cloud.my.id/anime/${a.backdrop||a.poster} -> HTTPError 404"
+    "https://api-cloud.my.id/$2 -> HTTPError 404",
+    "https://api-cloud.my.id/js/ui.js?v=1798610000 -> HTTPError 404"
    ],
    "sample": [
     "https://api-cloud.my.id/wrapped",
