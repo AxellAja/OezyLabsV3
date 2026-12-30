@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 10:25 UTC",
+ "updated": "2026-12-30 10:16 UTC",
  "providers": {
   "lol": {
    "pages": 81,
@@ -13,14 +13,14 @@
     "/api/badboy"
    ],
    "err_contoh": [
-    "https://api.lolhuman.xyz/feature/news/liputan-6 -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/news/cnn-indonesia-nasional -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/news/cnn-indonesia-hiburan -> HTTPError 429"
+    "https://api.lolhuman.xyz/feature/downloader/joox -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/downloader/instagram-hashtag -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/stalking/stalk-twitter -> HTTPError 429"
    ]
   },
   "gen": {
    "pages": 150,
-   "errors": 2,
+   "errors": 4,
    "endpoints": 755,
    "contoh": [
     "/api/ai/acloud",
@@ -30,8 +30,9 @@
     "/api/ai/aibaby"
    ],
    "err_contoh": [
+    "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404",
     "https://api.gencipta.com/id/status -> HTTPError 404",
-    "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404"
+    "https://api.gencipta.com/_next/static/chunks/${e} -> HTTPError 404"
    ]
   },
   "fgsi": {
@@ -45,19 +46,16 @@
    "dipakai": "data lama (0)"
   },
   "nex": {
-   "pages": 21,
-   "errors": 1,
-   "endpoints": 359,
-   "contoh": [
-    "/ai/Natalie",
-    "/ai/alisia",
-    "/ai/andisearch",
-    "/ai/bypass",
-    "/ai/chatgpt"
+   "pages": 150,
+   "errors": 0,
+   "endpoints": 0,
+   "contoh": [],
+   "err_contoh": [],
+   "sample": [
+    "https://api.nexray.eu.cc/category",
+    "\"key\":21},\"\\u002Fdownloader\\u002Fthreads\",\"Threads\",\"Download Threads content\",[1072],{\"name\":256,\"type\":17,\"required\":18,\"description\":19,\"example\":1073},\"https:\\u002F\\u002Fwww.threads.net\\u002F@xxx\\u002Fpost\\u002Fxxx\",{\"path\":1075,\"method\":10,\"name\":1076,\"category\":877,\"description\":1077,\"fields\":1078,\"active\":18,\"key\":21},\"\\u002Fdownloader\\u002Ftiktok\",\"TikTok\",\"Download video\\u002Ffoto dari TikTok\",[1079],{\"name\":256,\"type\":17,\"required\":18,\"description\":19,\"example\":1080},\"https:\\u002F\\u002Fvt.tiktok.com\\u002Fxxx\\u002F\",{\"path\":1082,\"method\":10,\"name\":1083,\"category\":877,\"description\":1084,\"fields\":1085,\"active\":18,\"key\":21},\"\\u002Fdownloader\\u002Ftwitter\",\"Twitter\",\"Download Twitter (X"
    ],
-   "err_contoh": [
-    "https://api.nexray.eu.cc/introduction -> HTTPError 404"
-   ]
+   "dipakai": "data lama (359)"
   },
   "neo": {
    "pages": 31,
@@ -82,7 +80,7 @@
    "dipakai": "data lama (390)"
   },
   "cld": {
-   "pages": 48,
+   "pages": 47,
    "errors": 16,
    "endpoints": 4,
    "contoh": [
@@ -94,11 +92,11 @@
    "err_contoh": [
     "https://api-cloud.my.id/$2 -> HTTPError 404",
     "https://api-cloud.my.id/a/${esc(src)} -> HTTPError 404",
-    "https://api-cloud.my.id/js/storage.js?v=1798620000 -> HTTPError 404"
+    "https://api-cloud.my.id/manifest.json -> HTTPError 404"
    ],
    "sample": [
-    "https://api-cloud.my.id/wrapped",
-    "Search', 30]], eps: [['Gemini Chat', 'AI', 230], ['Claude Haiku', 'AI', 150], ['Gemini Vision', 'AI', 30], ['Brat Maker', 'Maker', 60], ['Web Search', 'Search', 30]], pd: [40, 120, 90, 0, 150, 180, 40], rank: 2 },\n    dl:    { n: 'Bima', cats: [['Downloader', 260], ['Tools', 40], ['Stalker', 12]], eps: [['Terabox Downloader', 'Downloader', 150], ['TikTok Posts', 'Downloader', 70], ['Media DL', 'Downloader', 40], ['CDN Upload', 'Tools', 40], ['IG Stalk', 'Stalker', 12]], pd: [0, 0, 80, 120, 0, 60, 52], rank: 5 },\n    maker: { n: 'Sari', cats: [['Maker', 90], ['Canvas', 40], ['Premium', 5]], eps: [['Quote Card', 'Maker', 50], ['IQC Reply', 'Maker', 40], ['Fake Channel', 'Canvas', 40], ['Brat C"
+    "https://api-cloud.my.id/feedback",
+    "  <button data-type=\"question\" onclick=\"setType('question')\">Pertanyaan</button>\n      <button data-type=\"other\" onclick=\"setType('other')\">Lainnya</button>\n    </div>\n\n    <div class=\"fb-card\">\n      <div class=\"fld\" id=\"endpointField\">\n        <label>Endpoint terkait<span class=\"star\">*</span></label>\n        <input id=\"fbEndpoint\" placeholder=\"/tiktok/downloader\">\n      </div>\n\n      <div class=\"fld\">\n        <label>Subject<span class=\"star\">*</span></label>\n        <input id=\"fbSubject\" maxlength=\"120\" placeholder=\"Ringkasan singkat masukanmu\">\n      </div>\n\n      <div class=\"fld\">\n        <label id=\"messageLabel\">Pesan tambahan (opsional)</label>\n        <textarea id=\"fbMessage\" rows=\"5"
    ]
   },
   "faa": {
@@ -122,14 +120,12 @@
    "dipakai": "data lama (0)"
   },
   "vel": {
-   "pages": 150,
-   "errors": 0,
+   "pages": 0,
+   "errors": 1,
    "endpoints": 0,
    "contoh": [],
-   "err_contoh": [],
-   "sample": [
-    "https://velyn.hto.lol/dashboard/apis",
-    "konUp94uPwMR6SBLfEmor_rLJMMZrgn4ONCwpj7oyo\\\",\\n      \\\"type\\\": \\\"MP3\\\"\\n    }\\n  ]\\n}\"])</script><script>self.__next_f.push([1,\"d:Tf87,\"])</script><script>self.__next_f.push([1,\"{\\n  \\\"id\\\": 7503911686714183000,\\n  \\\"title\\\": \\\"kane gini di gabungin coi😋 collab w @fordan_ganzz915  #pequcpreset #fyp #presetalightmotion \\\",\\n  \\\"url\\\": \\\"https://www.tiktok.com/@pequc_presetz/video/7503911686714182918?_t=ZS-8wJznC7wfZN\\u0026_r=1\\\",\\n  \\\"created_at\\\": \\\"13 Mei 2025, 19:49\\\",\\n  \\\"stats\\\": {\\n    \\\"likeCount\\\": 6502,\\n    \\\"commentCount\\\": 95,\\n    \\\"shareCount\\\": 327,\\n    \\\"playCount\\\": \\\"64.6 K\\\",\\n    \\\"saveCount\\\": 1956\\n  },\\n  \\\"video\\\": {\\n    \\\"noWatermark\\\": \\\"https://v16m-default.tikto"
+   "err_contoh": [
+    "https://velyn.hto.lol/dashboard/apis -> HTTPError 522"
    ],
    "dipakai": "data lama (1)"
   }
