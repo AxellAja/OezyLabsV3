@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 10:16 UTC",
+ "updated": "2026-12-31 10:10 UTC",
  "providers": {
   "lol": {
    "pages": 81,
@@ -13,14 +13,14 @@
     "/api/badboy"
    ],
    "err_contoh": [
-    "https://api.lolhuman.xyz/feature/downloader/joox -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/downloader/instagram-hashtag -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/stalking/stalk-twitter -> HTTPError 429"
+    "https://api.lolhuman.xyz/feature/image-creator/fuck-girl-sertifikat -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/image-creator/receipt-creator -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/image-creator/good-girl-sertifikat -> HTTPError 429"
    ]
   },
   "gen": {
    "pages": 150,
-   "errors": 4,
+   "errors": 0,
    "endpoints": 755,
    "contoh": [
     "/api/ai/acloud",
@@ -29,11 +29,7 @@
     "/api/ai/ai4chat",
     "/api/ai/aibaby"
    ],
-   "err_contoh": [
-    "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404",
-    "https://api.gencipta.com/id/status -> HTTPError 404",
-    "https://api.gencipta.com/_next/static/chunks/${e} -> HTTPError 404"
-   ]
+   "err_contoh": []
   },
   "fgsi": {
    "pages": 0,
@@ -80,24 +76,14 @@
    "dipakai": "data lama (390)"
   },
   "cld": {
-   "pages": 47,
-   "errors": 16,
-   "endpoints": 4,
-   "contoh": [
-    "/chat",
-    "/feedback",
-    "/forgot",
-    "/plugin-ai"
-   ],
+   "pages": 0,
+   "errors": 1,
+   "endpoints": 0,
+   "contoh": [],
    "err_contoh": [
-    "https://api-cloud.my.id/$2 -> HTTPError 404",
-    "https://api-cloud.my.id/a/${esc(src)} -> HTTPError 404",
-    "https://api-cloud.my.id/manifest.json -> HTTPError 404"
+    "https://api-cloud.my.id/ -> URLError "
    ],
-   "sample": [
-    "https://api-cloud.my.id/feedback",
-    "  <button data-type=\"question\" onclick=\"setType('question')\">Pertanyaan</button>\n      <button data-type=\"other\" onclick=\"setType('other')\">Lainnya</button>\n    </div>\n\n    <div class=\"fb-card\">\n      <div class=\"fld\" id=\"endpointField\">\n        <label>Endpoint terkait<span class=\"star\">*</span></label>\n        <input id=\"fbEndpoint\" placeholder=\"/tiktok/downloader\">\n      </div>\n\n      <div class=\"fld\">\n        <label>Subject<span class=\"star\">*</span></label>\n        <input id=\"fbSubject\" maxlength=\"120\" placeholder=\"Ringkasan singkat masukanmu\">\n      </div>\n\n      <div class=\"fld\">\n        <label id=\"messageLabel\">Pesan tambahan (opsional)</label>\n        <textarea id=\"fbMessage\" rows=\"5"
-   ]
+   "dipakai": "data lama (4)"
   },
   "faa": {
    "pages": 0,
